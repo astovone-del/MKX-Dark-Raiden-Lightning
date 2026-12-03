@@ -22,12 +22,10 @@ Shader-based lightning recolor for Raiden in Mortal Kombat X (PC) via 3Dmigoto. 
    *(Alternatively, copy the contents of `Binaries\Retail` into the folder containing `MK10.exe`).*
 2. **ReShade Users:** If you already have ReShade installed as `d3d11.dll`, rename ReShade's DLL to `dxgi.dll` first.
 
-## Steam Overlay Troubleshooting (Optional)
+## Troubleshooting (Optional)
 
-For most users (including those using the 60 FPS Menu/Cutscenes mod), the Steam Overlay (`Shift + Tab`) works out of the box with `d3d11.dll`.  
-If your Steam Overlay stops opening due to conflicts with other ASI mods and you already have `dinput8.dll` in `MK10\Binaries\Retail`:
-
-* Rename `d3d11.dll` from this mod to `3dmigoto.asi` (or `z_3dmigoto.asi`).
+* **Low FPS Fix:** If you experience a 20–30 FPS cap after installing the mod, enable the **60fps patch** by **ermaccer** (Menus/Cutscenes) or disable in-game V-Sync.
+* **Steam Overlay:** For most users (including those using the 60fps patch), the Steam Overlay (`Shift + Tab`) works out of the box with `d3d11.dll`. If it stops opening due to conflicts with other ASI mods and you already have `dinput8.dll` in `MK10\Binaries\Retail`, simply rename `d3d11.dll` from this mod to `3dmigoto.asi` (or `z_3dmigoto.asi`).
 
 ## Controls & Rebinding
 
