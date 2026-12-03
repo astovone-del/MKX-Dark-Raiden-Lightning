@@ -24,7 +24,7 @@ Shader-based lightning recolor for Raiden in Mortal Kombat X (PC) via 3Dmigoto. 
 
 ## Troubleshooting (Optional)
 
-* **Low FPS Fix:** If you experience a 20–30 FPS cap after installing the mod, enable the **60fps patch** by **ermaccer** (Menus/Cutscenes) or disable in-game V-Sync.
+* **Low FPS Fix:** If you experience a 20–30 FPS cap after installing the mod, install the **[60fps patch (mkxhook_60only.zip)](https://github.com/ermaccer/MKXHook/releases/tag/0.6.1)** by **ermaccer** (Menus/Cutscenes) or disable in-game V-Sync.
 * **Steam Overlay:** For most users (including those using the 60fps patch), the Steam Overlay (`Shift + Tab`) works out of the box with `d3d11.dll`. If it stops opening due to conflicts with other ASI mods and you already have `dinput8.dll` in `MK10\Binaries\Retail`, simply rename `d3d11.dll` from this mod to `3dmigoto.asi` (or `z_3dmigoto.asi`).
 
 ## Controls & Rebinding
