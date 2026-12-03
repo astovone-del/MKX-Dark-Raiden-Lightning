@@ -1,5 +1,7 @@
 # Dark Raiden Red Lightning Mod (Mortal Kombat X)
 
+<img width="1920" height="1080" alt="MKXFrameLab_2026-11-24_22-48-59" src="https://github.com/user-attachments/assets/0c329296-3482-4586-8c5d-a48e0783374c" />
+
 Shader-based lightning recolor for Raiden in Mortal Kombat X (PC) via 3Dmigoto. Turns Raiden's default blue lightning, teleports, energy waves, X-Rays, and Fatalities into deep crimson red in the style of Dark Raiden from MK11.
 
 🔗 **Also available on Nexus Mods:** [Dark Raiden Red Lightning Mod](https://nexusmods.com)
