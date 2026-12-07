@@ -15,7 +15,7 @@ Shader-based lightning recolor for Raiden in Mortal Kombat X (PC) via 3Dmigoto. 
 
 ## Installation
 
-1. Download `MKX_Raiden_RedLightning_1.0.zip` from [Releases](../../releases) (or [Nexus Mods](https://nexusmods.com?tab=files)) and extract the `Binaries` folder into your MK10 root directory:
+1. Download `MKX_Raiden_RedLightning_1.1.zip` from [Releases](../../releases) (or [Nexus Mods](https://nexusmods.com?tab=files)) and extract the `Binaries` folder into your MK10 root directory:
    ```text
    ...\SteamLibrary\steamapps\common\MK10\
    ```
